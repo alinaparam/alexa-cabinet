@@ -316,9 +316,35 @@
           <div class="lesson-tab" onclick="switchLessons('august', this)">Август</div>
           <div class="lesson-tab" onclick="switchLessons('september', this)">Сентябрь</div>
           <div class="lesson-tab" onclick="switchLessons('october', this)">Октябрь</div>
-          <div class="lesson-tab active" onclick="switchLessons('november', this)">Ноябрь</div>
+          <div class="lesson-tab" onclick="switchLessons('november', this)">Ноябрь</div>
+          <div class="lesson-tab active" onclick="switchLessons('december', this)">Декабрь</div>
         </div>
-                <div class="lesson-month active" id="lessons-november">
+                <div class="lesson-month active" id="lessons-december">
+        <div class="lesson-item">
+          <div class="lesson-item-head" onclick="toggleLesson(this)">
+            <div class="lesson-title">Olympiad results &amp; English-speaking countries</div>
+            <div class="lesson-date-badge">5 декабря</div>
+            <div class="chevron">▼</div>
+          </div>
+          <div class="lesson-body">
+            <div class="lesson-section">
+              <div class="lesson-section-label">Что делали на уроке</div>
+              <ul class="topic-list">
+                <li>Разговор на английском про выходные: торговый центр, снег, очередь в магазине и мем с крокодилом</li>
+                <li>Истории из школы: олимпиада по физике и параграф по биологии про паразитов</li>
+                <li>Результат олимпиады по английскому — 47 из 75 🎉 Разобрали задания: phrasal verbs вместо idioms, текст про яблоки похвалил эксперт</li>
+                <li>Quiz «English-speaking countries»: apple pie, Stonehenge, Great Barrier Reef, Beefeaters, didgeridoo, Riverdance, Union Jack, bald eagle, Uncle Sam, the bush</li>
+                <li>Шутки «How different creatures say Happy New Year» — flu, skunk, cuckoo clock</li>
+                <li>Grammar: tell vs say — tell somebody, say something to somebody</li>
+                <li>Discussion: почему люди не любят AI в фильмах и играх</li>
+                <li>Видео: как иностранцы видят Россию — дача, картошка, бабушки и медведи 🐻</li>
+              </ul>
+            </div>
+            <div class="empty-state">Домашнего задания нет 🌿</div>
+          </div>
+        </div>
+      </div>
+                <div class="lesson-month" id="lessons-november">
         <div class="lesson-item">
           <div class="lesson-item-head" onclick="toggleLesson(this)">
             <div class="lesson-title">Emotions &amp; Feelings: Hospital of Emotions</div>
@@ -1467,7 +1493,8 @@
           <div class="month-tab" onclick="switchMonth(&apos;august&apos;, this)">Август</div>
           <div class="month-tab" onclick="switchMonth(&apos;september&apos;, this)">Сентябрь</div>
           <div class="month-tab" onclick="switchMonth(&apos;october&apos;, this)">Октябрь</div>
-          <div class="month-tab active" onclick="switchMonth(&apos;november&apos;, this)">Ноябрь</div>
+          <div class="month-tab" onclick="switchMonth(&apos;november&apos;, this)">Ноябрь</div>
+          <div class="month-tab active" onclick="switchMonth(&apos;december&apos;, this)">Декабрь</div>
         </div>
         <div class="month-stats" id="stats-july">
           <div class="stat-row">
@@ -1493,9 +1520,15 @@
             <div class="stat-box"><div class="sv">1/1</div><div class="sl">Домашек</div></div>
           </div>
         </div>
-        <div class="month-stats active" id="stats-november">
+        <div class="month-stats" id="stats-november">
           <div class="stat-row">
             <div class="stat-box"><div class="sv">6</div><div class="sl">Уроков</div></div>
+            <div class="stat-box"><div class="sv">0/0</div><div class="sl">Домашек</div></div>
+          </div>
+        </div>
+        <div class="month-stats active" id="stats-december">
+          <div class="stat-row">
+            <div class="stat-box"><div class="sv">1</div><div class="sl">Уроков</div></div>
             <div class="stat-box"><div class="sv">0/0</div><div class="sl">Домашек</div></div>
           </div>
         </div>
